@@ -1,0 +1,186 @@
+css/style.css
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    margin:0;
+    padding:0;
+}
+
+header{
+    background:#0d47a1;
+    padding:20px;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+nav .logo{
+    height:100px;
+}
+
+nav h1{
+    color:white;
+    
+    
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+}
+
+.hero{
+    height:80vh;
+    background:linear-gradient(135deg,#0d47a1,#1976d2);
+    color:white;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero h2{
+    font-size:3rem;
+}
+
+.hero p{
+    margin:20px 0;
+}
+
+.btn{
+    background:white;
+    color:#0d47a1;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:5px;
+    font-weight:bold;
+    transition: all 0.3 ease;
+    
+}
+
+.B1{
+    background-color: #0d47a1; 
+    color: white;
+}
+
+.B1:hover{
+    background-color: white;
+    color: crimson;
+}
+
+.sobre,
+.contato{
+    padding:60px 10%;
+    text-align:center;
+}
+
+.mvv{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    margin-top:30px;
+}
+
+.missao{
+    background:white;
+    padding:25px;
+    width:300px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+.visao{
+    background:white;
+    padding:25px;
+    width:300px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+.valores{
+    background:white;
+    padding:25px;
+    width:300px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+.servicos{
+    padding: 60px 10%;
+    text-align:center;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-top:30px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    width:300px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+.contato form{
+    display:flex;
+    flex-direction:column;
+    max-width:500px;
+    margin:auto;
+    gap:15px;
+}
+
+.contato input,
+.contato textarea{
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+.contato button{
+    padding:12px;
+    background:#0d47a1;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+#logo{
+    float: left;
+    display: flex;
+    align-items: center;
+}
+
+
+#logo img{
+   height: 97px;
+   width: auto;
+   display: block;
+}
